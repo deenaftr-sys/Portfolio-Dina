@@ -1,5 +1,5 @@
-// All copy comes from the Framer design (project "Portofolio Dina (copy)"), verbatim,
-// including its typos and date differences. Media lives in lib/media.ts.
+// All copy comes from the Framer design (project "Portofolio Dina (copy)"), with
+// spelling and grammar corrected. Its date differences are kept. Media lives in lib/media.ts.
 
 import { media, type ImageMedia, type VideoMedia, type YouTubeMedia } from '@/lib/media'
 
@@ -82,8 +82,8 @@ export const aboutContent = {
     "I'm currently studying Business Management, which adds another perspective to how I approach creativity, strategy, and the way ideas connect with people.",
   ],
   body: [
-    "Since I was 12, creating things has been one of the ways I understand and express what I feel. I really like observing something and sometimes i overthink it, and probably guilty of romanticising the smallest things... But that's also where a lot of my ideas begin.",
-    "I enjoy turning my question, emotions, and abstract ideas into visual arts. I'm interested in more than how something looks. I want to understand how people see it, interpret it, and feel about it. For me, good creative work doesn't simply ask for attention. It gives people something to see, think about, or feel…",
+    "Since I was 12, creating things has been one of the ways I understand and express what I feel. I really like observing something and sometimes I overthink it, and I'm probably guilty of romanticising the smallest things... But that's also where a lot of my ideas begin.",
+    "I enjoy turning my questions, emotions, and abstract ideas into visual arts. I'm interested in more than how something looks. I want to understand how people see it, interpret it, and feel about it. For me, good creative work doesn't simply ask for attention. It gives people something to see, think about, or feel…",
   ],
   capabilitiesLabel: 'Capabilities',
 }
@@ -94,7 +94,7 @@ export const capabilities = [
   'Art Direction',
   'Painting',
   'Sculpting',
-  'And.. Sometimes i play games..',
+  'And.. sometimes I play games..',
 ]
 
 export const contactContent = {
@@ -293,7 +293,7 @@ export const projects: Project[] = [
     blocks: [
       ...brandOpening(
         'MILO',
-        'VML Part of WPP',
+        'VML, part of WPP',
         'April 2025 – September 2025',
         'Integrated Campaigns, Social Media, Copywriting, Creative Coordination, Video Editing, Client Servicing',
       ),
@@ -455,7 +455,7 @@ export const projects: Project[] = [
             label: 'Overview',
             paragraphs: [
               {
-                text: "Behind every competition, there's a lot of information to keep track of",
+                text: "Behind every competition, there's a lot of information to keep track of.",
                 bold: true,
               },
               'DANCOW Indonesia Cerdas is an educational competition that brings together elementary schools from across Indonesia through interactive learning and friendly competition.',
@@ -514,24 +514,23 @@ export const projects: Project[] = [
       { type: 'label', text: "Here's some selected writings" },
       {
         type: 'writings',
-        // Framer points all three at the colour grading page (no article pages exist yet).
         items: [
           {
             title: 'How Indonesian Government Call Poverty an “Entrepreneurship”',
             blurb:
-              'An observation about my beloved country, and how the government turn poverty repackaged as entrepreneurial success.',
-            href: '/work/color-grading-and-visual-direction',
+              'An observation about my beloved country, and how the government repackages poverty as entrepreneurial success.',
+            href: 'https://medium.com/@deournne/how-indonesian-government-learned-to-call-poverty-an-entrepreneurship-742b26a37357',
           },
           {
             title: 'The What If Door',
             blurb:
               'An exploration of missed choices, alternate versions of ourselves, and the lives we almost lived.',
-            href: '/work/color-grading-and-visual-direction',
+            href: 'https://medium.com/@deournne/the-what-if-door-218a5c12068b',
           },
           {
             title: 'What Do You Think Are the Cruelest Words You Can Say to Someone You Once Loved?',
-            blurb: 'do you really love them if you say something specifically killing them inside?',
-            href: '/work/color-grading-and-visual-direction',
+            blurb: 'Do you really love them if you say something that specifically kills them inside?',
+            href: 'https://medium.com/@deournne/what-do-you-think-are-the-cruelest-words-you-can-say-to-someone-you-once-loved-f74d748f835f',
           },
         ],
       },
@@ -566,14 +565,14 @@ export const projects: Project[] = [
   {
     slug: 'color-grading-and-visual-direction',
     category: 'personal',
-    title: 'Colorgrading & Visual Arts',
+    title: 'Color Grading & Visual Arts',
     meta: { title: 'Color Grading & Photo Editing — Dina Fitriani', description: 'Image' },
     blocks: [
       { type: 'hero', eyebrow: 'Personal projects' },
-      { type: 'caption', items: ['Sometimes I do Colorgrading for videos and Pictures'] },
+      { type: 'caption', items: ['Sometimes I do color grading for videos and pictures'] },
       { type: 'video', media: media.gradingBefore, maxWidth: 682 },
       { type: 'video', media: media.gradingAfter, maxWidth: 683 },
-      { type: 'caption', items: ["Sometimes I'm a Visual/Art director.."] },
+      { type: 'caption', items: ["Sometimes I'm a visual/art director.."] },
       { type: 'images', items: [media.comebackBefore, media.comebackAfter] },
       {
         type: 'split',
@@ -582,7 +581,7 @@ export const projects: Project[] = [
             kind: 'text',
             paragraphs: [
               [{ text: 'Comeback', italic: true }, ' by Delorians:'],
-              'explored the idea of young love through the red string theory, the belief that two people are connected by an invisible thread, no matter how far apart they are.',
+              'Explored the idea of young love through the red string theory, the belief that two people are connected by an invisible thread, no matter how far apart they are.',
               'The concept follows someone who refuses to let go of that connection, even when the other person has already moved on.',
             ],
           },
@@ -591,8 +590,8 @@ export const projects: Project[] = [
           {
             kind: 'text',
             paragraphs: [
-              'I translated the MV concept into visual symbols, using the red string as the central element throughout the story. I explored visual metaphors could communicate emotions without relying too much on dialogue.',
-              'For the Spotify Cover, I took the picture using iPhone 12. I directed and composed the frame to make the red string and surrounding details work together as one visual story.\nI edited, adjusting the colours, (lightroom & snapseed) and overall mood to create a more cohesive visual atmosphere.\nI developed the final Spotify cover using IbispaintX, combining the edited photograph with layered graphic elements, hand-drawn details, and handwritten typography. I wanted the final artwork to feel personal, slightly imperfect, and connected to the emotion behind the song.',
+              'I translated the MV concept into visual symbols, using the red string as the central element throughout the story. I explored how visual metaphors could communicate emotions without relying too much on dialogue.',
+              'For the Spotify Cover, I took the picture using an iPhone 12. I directed and composed the frame to make the red string and surrounding details work together as one visual story.\nI edited it, adjusting the colours (Lightroom & Snapseed) and overall mood to create a more cohesive visual atmosphere.\nI developed the final Spotify cover using ibis Paint X, combining the edited photograph with layered graphic elements, hand-drawn details, and handwritten typography. I wanted the final artwork to feel personal, slightly imperfect, and connected to the emotion behind the song.',
             ],
           },
         ],
@@ -612,7 +611,7 @@ export const projects: Project[] = [
           },
         ],
       },
-      { type: 'caption', items: ['sometimes i also paint or make something..'], bold: true },
+      { type: 'caption', items: ['Sometimes I also paint or make something..'], bold: true },
       { type: 'image', media: media.sketches },
       { type: 'image', media: media.sculpting },
       {
@@ -675,7 +674,7 @@ export const projects: Project[] = [
                 '.',
               ],
               'I said yes partly because of my background in high school theatre, but mostly because I was drawn to the way the story used symbolic visuals to communicate emotions.',
-              "With a runtime of just three minutes, there wasn't much room for dialogue. the story relied on visual metaphors, body language, and transitions to explore intimacy, abandonment, pregnancy, and motherhood.\nWater became one of the central symbols.",
+              "With a runtime of just three minutes, there wasn't much room for dialogue. The story relied on visual metaphors, body language, and transitions to explore intimacy, abandonment, pregnancy, and motherhood.\nWater became one of the central symbols.",
               'An intimate moment gradually shifted into an underwater sequence, representing vulnerability, attachment, and the emotional weight of an experience that cannot simply be undone. Later, water returned as Letha faced abandonment and fear.',
               'More than anything, this project made me appreciate how much a visual can communicate without saying a single word. It also made me want to explore more of the filmmaking process, especially editing and visual storytelling.',
             ],
@@ -708,7 +707,7 @@ export const projects: Project[] = [
                 { text: 'Fireworks', italic: true },
                 ' follows Adira, a young woman who has grown used to handling everything on her own. Growing up in a troubled household, she learned early that keeping her feelings to herself was a way to stay safe.',
               ],
-              "Another Project with ASDC PH, I approached Adira as someone who wasn't necessarily cold or unwilling to connect. She was someone who had learned to become self-reliant because relying on others didn't always feel safe. I wanted to understand the difference between what she showed people and what she was actually feeling underneath.",
+              "In another project with ASDC PH, I approached Adira as someone who wasn't necessarily cold or unwilling to connect. She was someone who had learned to become self-reliant because relying on others didn't always feel safe. I wanted to understand the difference between what she showed people and what she was actually feeling underneath.",
               "One of the most important parts of the story is the connection between Adira's childhood and her adult behaviour. Her childhood memories, especially the moments involving her parents and Arga, help explain why she struggles with vulnerability. As the story progresses, Adira moves between wanting companionship and pushing it away.",
               "I saw this as an internal conflict rather than simply a relationship problem. She wants to be understood, but she's afraid that being truly seen will eventually make someone leave. The fireworks scene represents a small but meaningful shift. Adira finally allows herself to take Arga's hand and experience a moment without immediately retreating into self-protection.",
               "For me, the ending isn't about someone magically fixing her. It's about her becoming willing to try again, even when vulnerability still feels unfamiliar.",

@@ -366,7 +366,7 @@ function renderBlock(block: Block, i: number, project: Project) {
             // Framer sets the closing paragraphs small and muted on phone.
             grading &&
               i === project.blocks.length - 1 &&
-              'max-tablet:[&_.type-text-36]:text-[16px] max-tablet:[&_.type-text-36]:font-normal max-tablet:[&_.type-text-36]:leading-normal max-tablet:[&_.type-text-36]:text-muted-foreground',
+              'max-tablet:[&_.type-text-36]:text-[18px] max-tablet:[&_.type-text-36]:font-normal max-tablet:[&_.type-text-36]:leading-normal max-tablet:[&_.type-text-36]:text-muted-foreground',
           )}
         />
       )

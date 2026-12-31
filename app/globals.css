@@ -63,6 +63,24 @@
   --radius-xl: calc(var(--radius) * 1.4);
 }
 
+/* Phones: lighter secondary text, so it stays readable on small screens. */
+@media (width < 810px) {
+  :root {
+    --muted-foreground: #bdb6aa;
+    --emphasis: #ece7de;
+  }
+  .type-label,
+  .type-eyebrow {
+    font-size: 13px;
+    letter-spacing: 0.14em;
+  }
+  .type-small {
+    font-size: 15px;
+  }
+  .type-lead-18 {
+    font-weight: 400;
+  }
+}
 @media (width >= 810px) {
   :root {
     --gutter: 24.3px;
