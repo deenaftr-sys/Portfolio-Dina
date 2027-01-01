@@ -4,7 +4,7 @@ import { Inter } from 'next/font/google'
 import { AppProvider } from '@/components/app-provider'
 import { Header } from '@/components/header'
 import './globals.css'
-
+import Script from "next/script";
 // Variable font: covers the 300/400 weights Framer uses plus bold runs.
 const inter = Inter({
   subsets: ['latin'],
@@ -39,6 +39,13 @@ export default function RootLayout({
           {children}
         </AppProvider>
         {process.env.NODE_ENV === 'production' && <Analytics />}
+                <Script src="https://www.googletagmanager.com/gtag/js?id=G-TQXGFKGS3B" strategy="afterInteractive" />
+        <Script id="ga" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-TQXGFKGS3B');`}
+        </Script>
       </body>
     </html>
   )
